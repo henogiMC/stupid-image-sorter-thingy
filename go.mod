@@ -1,6 +1,6 @@
 module stupid-image-sorter-thingy
 
-go 1.18
+go 1.22
 
 require github.com/0x20h/go-media-metadata v0.2.10
 
